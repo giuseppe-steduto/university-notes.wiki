@@ -6,4 +6,5 @@ Please note that some items are in Italian, others in English.
 ***
 
 # Politecnico di Milano
-* [Analisi 2 (IT)](https://github.com/giuseppe-steduto/university-notes/wiki/Analisi-2)
+### Second year
+#### [[Analisi 2]]
